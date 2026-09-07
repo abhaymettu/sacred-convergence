@@ -80,7 +80,7 @@ Every row has quotable, independently-phrased instances. On anger: "do not let y
 
 Seven themes appear in six of seven traditions: forgive and show mercy (67 units; forgiveness interventions delta = 0.56, Wade et al. 2014, k = 53, N = 2,323), subdue ego and self-will (255), speak truthfully (177), cultivate contentment (80), treat others as yourself (29), be courageous (113), restrain your speech (48). The absences are informative rather than embarrassing: the Gita contains forgiveness among the divine virtues (16.3) but rarely as standalone imperative counsel, and the Tao Te Ching counsels softness over explicit courage.
 
-The Golden Rule deserves its own sentence: "treat others as yourself" is the famous candidate for universal ethics, and it is present but thin at verse level - 29 units across five traditions. The texts prefer to teach the same norm concretely (return your enemy's stray ox, Exodus 23:4) rather than abstractly.
+"treat others as yourself" is the famous candidate for universal ethics, and it is present but thin at verse level - 29 units across five traditions. The texts prefer to teach the same norm concretely (return your enemy's stray ox, Exodus 23:4) rather than abstractly.
 
 ### 4.4 What does not converge
 
