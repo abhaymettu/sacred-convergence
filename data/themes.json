@@ -1,0 +1,502 @@
+[
+  {
+    "theme_id": "give-generously-to-the-needy",
+    "name": "give generously to the needy",
+    "definition": "Give material help, alms, or a share of one's harvest and income to the poor and destitute.",
+    "example_gists": [
+      "giving to the poor brings lasting honor",
+      "give charity to the needy who don't beg persistently",
+      "leave gleanings of your harvest for the poor and stranger"
+    ]
+  },
+  {
+    "theme_id": "speak-truthfully",
+    "name": "speak truthfully and honestly",
+    "definition": "Tell the truth and refuse to lie, deceive, or give false testimony.",
+    "example_gists": [
+      "do not lie, speak the truth",
+      "do not spread false reports or false witness",
+      "avoid false testimony; ignore ill speech with dignity"
+    ]
+  },
+  {
+    "theme_id": "avoid-slander-and-gossip",
+    "name": "avoid slander and gossip",
+    "definition": "Refrain from backbiting, malicious rumor, and speaking ill of others behind their backs.",
+    "example_gists": [
+      "abandon slander and envy; join holy company and praise god",
+      "do not spread false rumors or give malicious testimony",
+      "do not listen to slander against others"
+    ]
+  },
+  {
+    "theme_id": "restrain-your-speech",
+    "name": "restrain your speech",
+    "definition": "Speak little and guard the tongue rather than talking freely or harshly.",
+    "example_gists": [
+      "curb your tongue instead of talking too much",
+      "hold your tongue instead of blurting out everything you think",
+      "true knowledge shows in silence, not in talking"
+    ]
+  },
+  {
+    "theme_id": "forgive-and-show-mercy",
+    "name": "forgive and show mercy",
+    "definition": "Pardon those who have wronged you and deal mercifully rather than vengefully.",
+    "example_gists": [
+      "forgive repeatedly, even seven times a day",
+      "forgive others with gracious forgiveness",
+      "show compassion as you have received it"
+    ]
+  },
+  {
+    "theme_id": "control-your-anger",
+    "name": "control your anger",
+    "definition": "Let go of wrath and refuse to be ruled by rage or resentment.",
+    "example_gists": [
+      "let go of anger, it only causes harm",
+      "eliminate anger through reasoning, since all things soon pass",
+      "give up anger, pride, and attachment to escape suffering"
+    ]
+  },
+  {
+    "theme_id": "do-not-steal-or-defraud",
+    "name": "do not steal or defraud",
+    "definition": "Refrain from theft, cheating, dishonest measures, and taking what belongs to another.",
+    "example_gists": [
+      "do not use dishonest, differing weights",
+      "do not cheat people or spread corruption on earth",
+      "do not steal or commit evil and sinful acts"
+    ]
+  },
+  {
+    "theme_id": "do-not-kill-unlawfully",
+    "name": "do not kill unlawfully",
+    "definition": "Refrain from murder and the unlawful taking of human life.",
+    "example_gists": [
+      "avoid killing, lying, stealing, and adultery",
+      "do not kill your own brother",
+      "do not secretly kill a fellow israelite"
+    ]
+  },
+  {
+    "theme_id": "practice-sexual-restraint",
+    "name": "practice sexual restraint",
+    "definition": "Avoid adultery and illicit sexual conduct, and keep modesty in dress and behavior.",
+    "example_gists": [
+      "you shall not commit adultery",
+      "abstain from idol offerings, sexual immorality, and blood",
+      "guard modesty in dress and behavior before non-relatives"
+    ]
+  },
+  {
+    "theme_id": "honor-parents-and-kin",
+    "name": "honor parents and kin",
+    "definition": "Respect, obey, and care for father, mother, and close family.",
+    "example_gists": [
+      "honor your father and mother",
+      "do not insult your father or mother",
+      "children, obey your parents in the lord"
+    ]
+  },
+  {
+    "theme_id": "treat-others-as-yourself",
+    "name": "treat others as yourself",
+    "definition": "Act toward others as you would have them act toward you, since harm and help return in kind.",
+    "example_gists": [
+      "as you injure your neighbor, so it's done to you",
+      "guardians should act and speak justly, as for their own children",
+      "sparing others while seeking happiness brings happiness after death"
+    ]
+  },
+  {
+    "theme_id": "protect-the-weak-and-stranger",
+    "name": "protect the weak and stranger",
+    "definition": "Defend orphans, widows, foreigners, and the powerless rather than oppressing them.",
+    "example_gists": [
+      "do not deny justice to the stranger or orphan",
+      "give orphans their full rightful property, don't take or swap it",
+      "do not oppress or mistreat foreigners"
+    ]
+  },
+  {
+    "theme_id": "judge-fairly-without-bribes",
+    "name": "judge fairly without bribes",
+    "definition": "Render impartial judgment and refuse bribes or favoritism when deciding disputes.",
+    "example_gists": [
+      "do not take bribes, they corrupt judgment",
+      "judge carefully, for you judge for god",
+      "appoint officials to govern the people justly"
+    ]
+  },
+  {
+    "theme_id": "keep-vows-and-promises",
+    "name": "keep vows and promises",
+    "definition": "Fulfill oaths, covenants, and commitments once they are made.",
+    "example_gists": [
+      "fulfill your covenants and do not break sworn oaths",
+      "do not delay fulfilling a vow you make",
+      "keep and fulfill whatever you have vowed"
+    ]
+  },
+  {
+    "theme_id": "avoid-quarrels-and-division",
+    "name": "avoid quarrels and division",
+    "definition": "Shun strife, faction, and needless dispute, and preserve unity within the community.",
+    "example_gists": [
+      "avoid strife between brothers and kinsmen",
+      "don't become divided after receiving clear guidance",
+      "do not quarrel with one another along the way"
+    ]
+  },
+  {
+    "theme_id": "choose-wise-company",
+    "name": "choose wise company",
+    "definition": "Keep company with the wise and virtuous and stay away from fools and the wicked.",
+    "example_gists": [
+      "seek the company of the wise and avoid fools",
+      "avoid bad company and stay near the teacher",
+      "stay away from a foolish person"
+    ]
+  },
+  {
+    "theme_id": "show-kindness-to-all-beings",
+    "name": "show kindness to all beings",
+    "definition": "Act with gentleness and compassion toward every creature rather than cruelty.",
+    "example_gists": [
+      "let go of cruelty and cherish kindness to all beings",
+      "show kindness to all and see god everywhere",
+      "be kind and speak gently to earn lasting loyalty"
+    ]
+  },
+  {
+    "theme_id": "serve-others-humbly",
+    "name": "serve others humbly",
+    "definition": "Take the lower place and serve other people as the path to true greatness.",
+    "example_gists": [
+      "serve others to become great",
+      "become a servant to be first",
+      "devote yourself to selfless service"
+    ]
+  },
+  {
+    "theme_id": "cultivate-humility",
+    "name": "cultivate humility, avoid pride",
+    "definition": "Lower yourself and avoid pride, arrogance, and boasting.",
+    "example_gists": [
+      "stay humble to gain honor, pride brings humiliation",
+      "humble yourself like a child to be greatest",
+      "do not be arrogant; come in humble submission"
+    ]
+  },
+  {
+    "theme_id": "subdue-ego-and-self-will",
+    "name": "subdue ego and self-will",
+    "definition": "Kill off self-conceit and the insistence on one's own will as the root obstacle to truth.",
+    "example_gists": [
+      "conquer your ego to win the battle of life",
+      "avoid egotism and selfishness or waste your life",
+      "let go of vanity, worship the divine and do good to others"
+    ]
+  },
+  {
+    "theme_id": "master-desire-and-the-senses",
+    "name": "master desire and the senses",
+    "definition": "Rein in craving, lust, and sensory appetite instead of being driven by them.",
+    "example_gists": [
+      "subdue your senses and free yourself from pride",
+      "restrain your restless desires to meet god",
+      "confine desire and aversion to what's in your power"
+    ]
+  },
+  {
+    "theme_id": "practice-moderation-in-appetites",
+    "name": "practice moderation in appetites",
+    "definition": "Eat, drink, sleep, and indulge in measure, avoiding excess and luxury.",
+    "example_gists": [
+      "practice moderation in eating and sleeping",
+      "dress properly for worship, eat and drink without excess",
+      "do not crave rich food offered by others, it deceives"
+    ]
+  },
+  {
+    "theme_id": "do-not-hoard-or-chase-wealth",
+    "name": "do not hoard or chase wealth",
+    "definition": "Refuse to pile up riches or exhaust yourself pursuing them, since wealth does not last.",
+    "example_gists": [
+      "do not foolishly hoard wealth like a bee",
+      "don't wear yourself out chasing wealth",
+      "share your grain rather than hoarding it"
+    ]
+  },
+  {
+    "theme_id": "cultivate-contentment",
+    "name": "be content with enough",
+    "definition": "Be satisfied with what you have rather than driven by endless ambition.",
+    "example_gists": [
+      "contentment with your lot outweighs endless ambition",
+      "conquer the five vices to find contentment",
+      "prefer a little peace over much gain with stress"
+    ]
+  },
+  {
+    "theme_id": "stay-even-minded-in-fortune",
+    "name": "stay even-minded in fortune",
+    "definition": "Meet pleasure and pain, praise and blame, gain and loss with the same steady mind.",
+    "example_gists": [
+      "stay even-tempered through pleasure, pain, honor, and disgrace",
+      "regard pleasure and pain as the same",
+      "do not crave the pleasant or dread the unpleasant"
+    ]
+  },
+  {
+    "theme_id": "endure-hardship-patiently",
+    "name": "endure hardship patiently",
+    "definition": "Bear suffering, delay, and injustice with patience and perseverance.",
+    "example_gists": [
+      "be patient for the sake of your lord",
+      "be patient, like a farmer awaiting the harvest",
+      "endure unjust suffering for conscience's sake"
+    ]
+  },
+  {
+    "theme_id": "be-courageous-and-unafraid",
+    "name": "be courageous and unafraid",
+    "definition": "Take courage and act without fear in the face of danger or opposition.",
+    "example_gists": [
+      "be strong and courageous; do not fear, god is with you",
+      "be strong and unafraid, for god is with you",
+      "face your trials bravely without hesitation"
+    ]
+  },
+  {
+    "theme_id": "give-thanks-for-blessings",
+    "name": "give thanks for blessings",
+    "definition": "Practice gratitude for what you have received rather than ingratitude or complaint.",
+    "example_gists": [
+      "give thanks in all circumstances",
+      "gratitude benefits yourself; ingratitude does not harm god",
+      "give thanks to god for his enduring mercy"
+    ]
+  },
+  {
+    "theme_id": "examine-yourself-honestly",
+    "name": "examine yourself honestly",
+    "definition": "Look inward at your own mind and conduct instead of blaming or scrutinizing others.",
+    "example_gists": [
+      "examine what your mind is truly focused on",
+      "look within yourself instead of being blinded by pride",
+      "cleanse your inner self, not just appearances"
+    ]
+  },
+  {
+    "theme_id": "stay-vigilant-and-diligent",
+    "name": "stay vigilant and diligent",
+    "definition": "Remain watchful, awake, and industrious rather than heedless, idle, or asleep.",
+    "example_gists": [
+      "watch and pray to avoid temptation",
+      "do not be lazy, remember god in meditation",
+      "stay watchful and pull yourself out of the evil path"
+    ]
+  },
+  {
+    "theme_id": "remember-your-mortality",
+    "name": "remember your mortality",
+    "definition": "Keep death and the shortness of life in view, and act now before time runs out.",
+    "example_gists": [
+      "listen to the saints and remember that all must die",
+      "reflect on mortality rather than seek only feasting",
+      "you must leave everything behind when you depart"
+    ]
+  },
+  {
+    "theme_id": "accept-what-you-cannot-control",
+    "name": "accept what you cannot control",
+    "definition": "Willingly accept fate, providence, or the divine will rather than resisting what happens.",
+    "example_gists": [
+      "wish for things to happen as they actually do",
+      "accept god's will for peace; self-ignorance is false flattery",
+      "accept whatever nature brings as good for you"
+    ]
+  },
+  {
+    "theme_id": "seek-wisdom-and-instruction",
+    "name": "seek wisdom and instruction",
+    "definition": "Pursue understanding, heed teaching, and welcome honest correction over flattery.",
+    "example_gists": [
+      "abandon foolishness and pursue understanding",
+      "the discerning actively seek out knowledge",
+      "value honest reproof over flattering praise"
+    ]
+  },
+  {
+    "theme_id": "avoid-hypocrisy-and-pretense",
+    "name": "avoid hypocrisy and pretense",
+    "definition": "Live consistently with what you profess instead of performing piety for an audience.",
+    "example_gists": [
+      "you do not practice what you preach",
+      "do not pray showily to be seen by others",
+      "stop your hypocrisy, death could come any moment"
+    ]
+  },
+  {
+    "theme_id": "do-not-judge-others",
+    "name": "do not judge others",
+    "definition": "Refrain from condemning other people or being disturbed by their faults.",
+    "example_gists": [
+      "do not judge others, so you won't be judged",
+      "do not slander or praise others; treat all equally",
+      "don't be troubled by another's sin, it isn't yours to bear"
+    ]
+  },
+  {
+    "theme_id": "do-not-envy-others",
+    "name": "do not envy others",
+    "definition": "Refuse to covet or resent the wealth, status, or success of other people.",
+    "example_gists": [
+      "do not envy others' wealth; be gentle with believers",
+      "don't envy sinners, envy those who fear god",
+      "stay vigilant and don't covet others' possessions"
+    ]
+  },
+  {
+    "theme_id": "worship-one-god-alone",
+    "name": "worship one god alone",
+    "definition": "Direct worship to the one God and reject idols and rival deities.",
+    "example_gists": [
+      "do not worship any deity besides god",
+      "make no molten idols to worship",
+      "get rid of foreign gods and devote your heart to god"
+    ]
+  },
+  {
+    "theme_id": "remember-the-divine-constantly",
+    "name": "remember the divine constantly",
+    "definition": "Keep God continually in mind through remembrance, meditation, or repetition of the divine name.",
+    "example_gists": [
+      "meditate on god with every breath",
+      "never forget god, even for a moment",
+      "remember god humbly morning and evening, avoid heedlessness"
+    ]
+  },
+  {
+    "theme_id": "sing-praise-to-the-divine",
+    "name": "sing praise to the divine",
+    "definition": "Praise, glorify, and celebrate God in speech and song.",
+    "example_gists": [
+      "sing god's praises to be saved",
+      "it is good to give thanks and sing praises to god",
+      "let everything that breathes praise god"
+    ]
+  },
+  {
+    "theme_id": "love-and-devote-yourself-to-god",
+    "name": "love and devote yourself to god",
+    "definition": "Give God wholehearted love and exclusive devotion.",
+    "example_gists": [
+      "love god and reflect on his word",
+      "love god with all your heart, soul, mind",
+      "devote yourself exclusively to god"
+    ]
+  },
+  {
+    "theme_id": "trust-god-not-mortals",
+    "name": "trust god not mortals",
+    "definition": "Place reliance on God rather than on human rulers, allies, or your own understanding.",
+    "example_gists": [
+      "cursed is the one who trusts in mortals instead of god",
+      "do not trust in human rulers for help",
+      "if you believe in god, place your trust in him"
+    ]
+  },
+  {
+    "theme_id": "obey-divine-commandments",
+    "name": "obey divine commandments",
+    "definition": "Keep and carry out God's commands, statutes, and revealed law.",
+    "example_gists": [
+      "keep god's commandments and do them",
+      "obey god and his messenger and do not turn away",
+      "obey god's commands to remain his people"
+    ]
+  },
+  {
+    "theme_id": "repent-and-turn-back",
+    "name": "repent and turn back",
+    "definition": "Confess and abandon wrongdoing, turning back toward God for forgiveness.",
+    "example_gists": [
+      "repent and reform after wrongdoing to be forgiven",
+      "repent sincerely and return to god",
+      "turn from wicked ways and stop worshiping other gods"
+    ]
+  },
+  {
+    "theme_id": "pray-regularly-and-sincerely",
+    "name": "pray regularly and sincerely",
+    "definition": "Maintain steady, sincere prayer and supplication to God.",
+    "example_gists": [
+      "pray without ceasing at all times",
+      "pray during the night as extra devotion",
+      "woe to those who pray without sincerity"
+    ]
+  },
+  {
+    "theme_id": "follow-a-true-teacher",
+    "name": "follow a true teacher",
+    "definition": "Seek out and obey an authentic guide, guru, or prophet rather than a false one.",
+    "example_gists": [
+      "seek out the true teacher to find god",
+      "follow the guru's teachings and praise god",
+      "heed the prophet god will raise up for you"
+    ]
+  },
+  {
+    "theme_id": "inner-devotion-over-outward-ritual",
+    "name": "inner devotion over outward ritual",
+    "definition": "Value sincerity of heart above formal observance performed without understanding.",
+    "example_gists": [
+      "outward ritual is useless without remembering god in your heart",
+      "practice justice, mercy, and faith, not just ritual",
+      "ritual without true understanding brings no liberation"
+    ]
+  },
+  {
+    "theme_id": "perform-prescribed-rites-and-offerings",
+    "name": "perform prescribed rites and offerings",
+    "definition": "Carry out the sacrifices, offerings, festivals, and ceremonies as prescribed.",
+    "example_gists": [
+      "present an unblemished burnt offering to god",
+      "bring your meat offering to the priest",
+      "observe the feast of unleavened bread every year"
+    ]
+  },
+  {
+    "theme_id": "keep-the-day-of-rest",
+    "name": "keep the day of rest",
+    "definition": "Observe the sabbath or appointed holy day by resting from work and keeping it sacred.",
+    "example_gists": [
+      "keep the sabbath day holy",
+      "do not carry burdens on the sabbath; keep it holy",
+      "rest from work on the sabbath, you and household"
+    ]
+  },
+  {
+    "theme_id": "maintain-ritual-purity",
+    "name": "maintain ritual purity",
+    "definition": "Wash, cleanse, and avoid defilement in order to remain ritually pure.",
+    "example_gists": [
+      "wash your clothes if you carry an impure carcass",
+      "put the ritually unclean outside the camp",
+      "purify yourselves and wash your clothes to prepare for god"
+    ]
+  },
+  {
+    "theme_id": "your-deeds-determine-your-fate",
+    "name": "your deeds determine your fate",
+    "definition": "What you sow you reap; actions return upon their doer and shape your destiny.",
+    "example_gists": [
+      "you reap what you sow",
+      "you must bear the consequences of your own actions",
+      "harmful actions eventually rebound on their doer"
+    ]
+  }
+]

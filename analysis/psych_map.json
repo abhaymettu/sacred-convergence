@@ -1,0 +1,116 @@
+{
+ "control-your-anger": {
+  "psych": "CBT anger treatment",
+  "effect": "d = 0.70",
+  "citation": "Beck & Fernandez 1998 (50 studies, N=1,640)",
+  "url": "https://link.springer.com/article/10.1023/A:1018763902991"
+ },
+ "master-desire-and-the-senses": {
+  "psych": "laboratory self-control",
+  "effect": "d = 0.62*",
+  "citation": "Hagger et al. 2010 (*lab ego-depletion tasks; replication debated)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5621751/"
+ },
+ "stay-vigilant-and-diligent": {
+  "psych": "mindfulness training",
+  "effect": "d = 0.38 anxiety / 0.30 depression",
+  "citation": "Goyal et al. 2014 (47 trials, N=3,515)",
+  "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/1809754"
+ },
+ "show-kindness-to-all-beings": {
+  "psych": "acts-of-kindness interventions",
+  "effect": "delta = 0.28",
+  "citation": "Curry et al. 2018 (27 studies, N=4,045)",
+  "url": "https://eprints.bournemouth.ac.uk/30561/"
+ },
+ "give-generously-to-the-needy": {
+  "psych": "prosocial spending",
+  "effect": "small, replicates cross-culturally",
+  "citation": "Aknin et al. 2013; 2020 registered replication",
+  "url": "https://www.nber.org/papers/w16415"
+ },
+ "cultivate-humility": {
+  "psych": "humility/intellectual humility",
+  "effect": null,
+  "citation": "emerging trait literature, no settled meta-analytic effect",
+  "url": null
+ },
+ "seek-wisdom-and-instruction": {
+  "psych": "wisdom/learning",
+  "effect": null,
+  "citation": "correlational wisdom literature",
+  "url": null
+ },
+ "practice-moderation-in-appetites": {
+  "psych": "dietary restraint/self-regulation",
+  "effect": null,
+  "citation": "mixed restraint literature",
+  "url": null
+ },
+ "do-not-kill-unlawfully": {
+  "psych": "moral norm, not an intervention",
+  "effect": null,
+  "citation": null,
+  "url": null
+ },
+ "forgive-and-show-mercy": {
+  "psych": "forgiveness interventions",
+  "effect": "delta = 0.56",
+  "citation": "Wade et al. 2014 (k=53, N=2,323)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK201856/"
+ },
+ "accept-what-you-cannot-control": {
+  "psych": "acceptance-based therapy (ACT)",
+  "effect": "g = 0.30-0.56",
+  "citation": "A-Tjak et al. 2015 (39 RCTs, N=1,821)",
+  "url": "https://doi.org/10.1159/000365764"
+ },
+ "give-thanks-for-blessings": {
+  "psych": "gratitude interventions",
+  "effect": "d = 0.17-0.31",
+  "citation": "Davis et al. 2016",
+  "url": "https://doi.org/10.1037/cou0000107"
+ },
+ "remember-your-mortality": {
+  "psych": "mortality salience (TMT)",
+  "effect": null,
+  "citation": "large experimental literature, no wellbeing meta-effect",
+  "url": null
+ },
+ "treat-others-as-yourself": {
+  "psych": "norm of reciprocity",
+  "effect": null,
+  "citation": "Gouldner 1960; cooperation experiments",
+  "url": null
+ },
+ "subdue-ego-and-self-will": {
+  "psych": "ego/self transcendence",
+  "effect": null,
+  "citation": "overlaps humility literature",
+  "url": null
+ },
+ "be-courageous-and-unafraid": {
+  "psych": "courage/exposure",
+  "effect": null,
+  "citation": "exposure therapy adjacent; no direct meta",
+  "url": null
+ },
+ "restrain-your-speech": {
+  "psych": "inhibitory control of speech",
+  "effect": null,
+  "citation": "thin",
+  "url": null
+ },
+ "speak-truthfully": {
+  "psych": "honesty research",
+  "effect": null,
+  "citation": "thin intervention literature",
+  "url": null
+ },
+ "cultivate-contentment": {
+  "psych": "hedonic adaptation / voluntary simplicity",
+  "effect": null,
+  "citation": "thin intervention literature",
+  "url": null
+ }
+}

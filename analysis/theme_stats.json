@@ -1,0 +1,936 @@
+{
+ "per_tradition": {
+  "total_units": {
+   "christianity": 31102,
+   "islam": 6236,
+   "judaism": 23206,
+   "hinduism": 701,
+   "buddhism": 414,
+   "taoism": 217,
+   "sikhism": 26486,
+   "stoic_control": 435
+  },
+  "candidates": {
+   "christianity": 4398,
+   "islam": 1512,
+   "judaism": 3300,
+   "hinduism": 152,
+   "buddhism": 167,
+   "taoism": 69,
+   "sikhism": 7237,
+   "stoic_control": 220
+  },
+  "advice": {
+   "christianity": 1756,
+   "islam": 631,
+   "judaism": 1257,
+   "hinduism": 73,
+   "buddhism": 165,
+   "taoism": 53,
+   "sikhism": 4368,
+   "stoic_control": 208
+  }
+ },
+ "themes": [
+  {
+   "theme_id": "cultivate-humility",
+   "name": "cultivate humility, avoid pride",
+   "coverage": {
+    "christianity": 58,
+    "judaism": 23,
+    "islam": 15,
+    "hinduism": 2,
+    "buddhism": 6,
+    "taoism": 10,
+    "sikhism": 162,
+    "stoic_control": 12
+   },
+   "n_religions": 7,
+   "in_all_religions": true,
+   "total": 288,
+   "christianity_nt_only": 21
+  },
+  {
+   "theme_id": "master-desire-and-the-senses",
+   "name": "master desire and the senses",
+   "coverage": {
+    "christianity": 17,
+    "judaism": 3,
+    "islam": 3,
+    "hinduism": 22,
+    "buddhism": 37,
+    "taoism": 2,
+    "sikhism": 164,
+    "stoic_control": 18
+   },
+   "n_religions": 7,
+   "in_all_religions": true,
+   "total": 266,
+   "christianity_nt_only": 10
+  },
+  {
+   "theme_id": "seek-wisdom-and-instruction",
+   "name": "seek wisdom and instruction",
+   "coverage": {
+    "christianity": 70,
+    "judaism": 59,
+    "islam": 3,
+    "hinduism": 3,
+    "buddhism": 15,
+    "taoism": 1,
+    "sikhism": 53,
+    "stoic_control": 6
+   },
+   "n_religions": 7,
+   "in_all_religions": true,
+   "total": 210,
+   "christianity_nt_only": 11
+  },
+  {
+   "theme_id": "give-generously-to-the-needy",
+   "name": "give generously to the needy",
+   "coverage": {
+    "christianity": 42,
+    "judaism": 29,
+    "islam": 35,
+    "hinduism": 1,
+    "buddhism": 5,
+    "taoism": 1,
+    "sikhism": 16,
+    "stoic_control": 2
+   },
+   "n_religions": 7,
+   "in_all_religions": true,
+   "total": 131,
+   "christianity_nt_only": 16
+  },
+  {
+   "theme_id": "stay-vigilant-and-diligent",
+   "name": "stay vigilant and diligent",
+   "coverage": {
+    "christianity": 37,
+    "judaism": 11,
+    "islam": 2,
+    "hinduism": 2,
+    "buddhism": 20,
+    "taoism": 3,
+    "sikhism": 43,
+    "stoic_control": 3
+   },
+   "n_religions": 7,
+   "in_all_religions": true,
+   "total": 121,
+   "christianity_nt_only": 19
+  },
+  {
+   "theme_id": "show-kindness-to-all-beings",
+   "name": "show kindness to all beings",
+   "coverage": {
+    "christianity": 39,
+    "judaism": 9,
+    "islam": 7,
+    "hinduism": 3,
+    "buddhism": 2,
+    "taoism": 1,
+    "sikhism": 40,
+    "stoic_control": 10
+   },
+   "n_religions": 7,
+   "in_all_religions": true,
+   "total": 111,
+   "christianity_nt_only": 14
+  },
+  {
+   "theme_id": "control-your-anger",
+   "name": "control your anger",
+   "coverage": {
+    "christianity": 12,
+    "judaism": 5,
+    "islam": 2,
+    "hinduism": 2,
+    "buddhism": 6,
+    "taoism": 2,
+    "sikhism": 24,
+    "stoic_control": 9
+   },
+   "n_religions": 7,
+   "in_all_religions": true,
+   "total": 62,
+   "christianity_nt_only": 4
+  },
+  {
+   "theme_id": "practice-moderation-in-appetites",
+   "name": "practice moderation in appetites",
+   "coverage": {
+    "christianity": 11,
+    "judaism": 8,
+    "islam": 4,
+    "hinduism": 4,
+    "buddhism": 4,
+    "taoism": 5,
+    "sikhism": 6,
+    "stoic_control": 6
+   },
+   "n_religions": 7,
+   "in_all_religions": true,
+   "total": 48,
+   "christianity_nt_only": 2
+  },
+  {
+   "theme_id": "do-not-kill-unlawfully",
+   "name": "do not kill unlawfully",
+   "coverage": {
+    "christianity": 9,
+    "judaism": 6,
+    "islam": 8,
+    "hinduism": 1,
+    "buddhism": 3,
+    "taoism": 4,
+    "sikhism": 1,
+    "stoic_control": 0
+   },
+   "n_religions": 7,
+   "in_all_religions": true,
+   "total": 32,
+   "christianity_nt_only": 5
+  },
+  {
+   "theme_id": "subdue-ego-and-self-will",
+   "name": "subdue ego and self-will",
+   "coverage": {
+    "christianity": 13,
+    "judaism": 3,
+    "islam": 0,
+    "hinduism": 4,
+    "buddhism": 3,
+    "taoism": 2,
+    "sikhism": 229,
+    "stoic_control": 1
+   },
+   "n_religions": 6,
+   "in_all_religions": false,
+   "total": 255,
+   "christianity_nt_only": 9
+  },
+  {
+   "theme_id": "speak-truthfully",
+   "name": "speak truthfully and honestly",
+   "coverage": {
+    "christianity": 20,
+    "judaism": 24,
+    "islam": 17,
+    "hinduism": 1,
+    "buddhism": 6,
+    "taoism": 0,
+    "sikhism": 103,
+    "stoic_control": 6
+   },
+   "n_religions": 6,
+   "in_all_religions": false,
+   "total": 177,
+   "christianity_nt_only": 6
+  },
+  {
+   "theme_id": "be-courageous-and-unafraid",
+   "name": "be courageous and unafraid",
+   "coverage": {
+    "christianity": 59,
+    "judaism": 37,
+    "islam": 6,
+    "hinduism": 2,
+    "buddhism": 1,
+    "taoism": 0,
+    "sikhism": 6,
+    "stoic_control": 2
+   },
+   "n_religions": 6,
+   "in_all_religions": false,
+   "total": 113,
+   "christianity_nt_only": 22
+  },
+  {
+   "theme_id": "cultivate-contentment",
+   "name": "be content with enough",
+   "coverage": {
+    "christianity": 14,
+    "judaism": 6,
+    "islam": 0,
+    "hinduism": 3,
+    "buddhism": 5,
+    "taoism": 1,
+    "sikhism": 44,
+    "stoic_control": 7
+   },
+   "n_religions": 6,
+   "in_all_religions": false,
+   "total": 80,
+   "christianity_nt_only": 2
+  },
+  {
+   "theme_id": "forgive-and-show-mercy",
+   "name": "forgive and show mercy",
+   "coverage": {
+    "christianity": 31,
+    "judaism": 4,
+    "islam": 13,
+    "hinduism": 0,
+    "buddhism": 1,
+    "taoism": 2,
+    "sikhism": 9,
+    "stoic_control": 7
+   },
+   "n_religions": 6,
+   "in_all_religions": false,
+   "total": 67,
+   "christianity_nt_only": 21
+  },
+  {
+   "theme_id": "restrain-your-speech",
+   "name": "restrain your speech",
+   "coverage": {
+    "christianity": 14,
+    "judaism": 14,
+    "islam": 1,
+    "hinduism": 0,
+    "buddhism": 5,
+    "taoism": 2,
+    "sikhism": 11,
+    "stoic_control": 1
+   },
+   "n_religions": 6,
+   "in_all_religions": false,
+   "total": 48,
+   "christianity_nt_only": 2
+  },
+  {
+   "theme_id": "treat-others-as-yourself",
+   "name": "treat others as yourself",
+   "coverage": {
+    "christianity": 19,
+    "judaism": 4,
+    "islam": 1,
+    "hinduism": 1,
+    "buddhism": 3,
+    "taoism": 1,
+    "sikhism": 0,
+    "stoic_control": 0
+   },
+   "n_religions": 6,
+   "in_all_religions": false,
+   "total": 29,
+   "christianity_nt_only": 12
+  },
+  {
+   "theme_id": "remember-the-divine-constantly",
+   "name": "remember the divine constantly",
+   "coverage": {
+    "christianity": 14,
+    "judaism": 9,
+    "islam": 20,
+    "hinduism": 6,
+    "buddhism": 0,
+    "taoism": 0,
+    "sikhism": 1686,
+    "stoic_control": 0
+   },
+   "n_religions": 5,
+   "in_all_religions": false,
+   "total": 1735,
+   "christianity_nt_only": 2
+  },
+  {
+   "theme_id": "follow-a-true-teacher",
+   "name": "follow a true teacher",
+   "coverage": {
+    "christianity": 27,
+    "judaism": 6,
+    "islam": 5,
+    "hinduism": 0,
+    "buddhism": 5,
+    "taoism": 0,
+    "sikhism": 605,
+    "stoic_control": 0
+   },
+   "n_religions": 5,
+   "in_all_religions": false,
+   "total": 648,
+   "christianity_nt_only": 20
+  },
+  {
+   "theme_id": "love-and-devote-yourself-to-god",
+   "name": "love and devote yourself to god",
+   "coverage": {
+    "christianity": 44,
+    "judaism": 34,
+    "islam": 4,
+    "hinduism": 10,
+    "buddhism": 0,
+    "taoism": 0,
+    "sikhism": 487,
+    "stoic_control": 0
+   },
+   "n_religions": 5,
+   "in_all_religions": false,
+   "total": 579,
+   "christianity_nt_only": 7
+  },
+  {
+   "theme_id": "perform-prescribed-rites-and-offerings",
+   "name": "perform prescribed rites and offerings",
+   "coverage": {
+    "christianity": 110,
+    "judaism": 190,
+    "islam": 11,
+    "hinduism": 3,
+    "buddhism": 0,
+    "taoism": 0,
+    "sikhism": 1,
+    "stoic_control": 0
+   },
+   "n_religions": 5,
+   "in_all_religions": false,
+   "total": 315,
+   "christianity_nt_only": 3
+  },
+  {
+   "theme_id": "choose-wise-company",
+   "name": "choose wise company",
+   "coverage": {
+    "christianity": 23,
+    "judaism": 19,
+    "islam": 25,
+    "hinduism": 0,
+    "buddhism": 8,
+    "taoism": 0,
+    "sikhism": 207,
+    "stoic_control": 1
+   },
+   "n_religions": 5,
+   "in_all_religions": false,
+   "total": 283,
+   "christianity_nt_only": 0
+  },
+  {
+   "theme_id": "obey-divine-commandments",
+   "name": "obey divine commandments",
+   "coverage": {
+    "christianity": 117,
+    "judaism": 82,
+    "islam": 34,
+    "hinduism": 2,
+    "buddhism": 0,
+    "taoism": 0,
+    "sikhism": 42,
+    "stoic_control": 1
+   },
+   "n_religions": 5,
+   "in_all_religions": false,
+   "total": 278,
+   "christianity_nt_only": 17
+  },
+  {
+   "theme_id": "trust-god-not-mortals",
+   "name": "trust god not mortals",
+   "coverage": {
+    "christianity": 53,
+    "judaism": 25,
+    "islam": 15,
+    "hinduism": 2,
+    "buddhism": 0,
+    "taoism": 0,
+    "sikhism": 115,
+    "stoic_control": 2
+   },
+   "n_religions": 5,
+   "in_all_religions": false,
+   "total": 212,
+   "christianity_nt_only": 14
+  },
+  {
+   "theme_id": "remember-your-mortality",
+   "name": "remember your mortality",
+   "coverage": {
+    "christianity": 5,
+    "judaism": 3,
+    "islam": 2,
+    "hinduism": 0,
+    "buddhism": 3,
+    "taoism": 0,
+    "sikhism": 89,
+    "stoic_control": 16
+   },
+   "n_religions": 5,
+   "in_all_religions": false,
+   "total": 118,
+   "christianity_nt_only": 0
+  },
+  {
+   "theme_id": "accept-what-you-cannot-control",
+   "name": "accept what you cannot control",
+   "coverage": {
+    "christianity": 3,
+    "judaism": 1,
+    "islam": 2,
+    "hinduism": 1,
+    "buddhism": 0,
+    "taoism": 0,
+    "sikhism": 69,
+    "stoic_control": 34
+   },
+   "n_religions": 5,
+   "in_all_religions": false,
+   "total": 110,
+   "christianity_nt_only": 2
+  },
+  {
+   "theme_id": "inner-devotion-over-outward-ritual",
+   "name": "inner devotion over outward ritual",
+   "coverage": {
+    "christianity": 9,
+    "judaism": 3,
+    "islam": 2,
+    "hinduism": 0,
+    "buddhism": 2,
+    "taoism": 0,
+    "sikhism": 88,
+    "stoic_control": 0
+   },
+   "n_religions": 5,
+   "in_all_religions": false,
+   "total": 104,
+   "christianity_nt_only": 6
+  },
+  {
+   "theme_id": "stay-even-minded-in-fortune",
+   "name": "stay even-minded in fortune",
+   "coverage": {
+    "christianity": 0,
+    "judaism": 2,
+    "islam": 6,
+    "hinduism": 13,
+    "buddhism": 5,
+    "taoism": 0,
+    "sikhism": 35,
+    "stoic_control": 42
+   },
+   "n_religions": 5,
+   "in_all_religions": false,
+   "total": 103,
+   "christianity_nt_only": 0
+  },
+  {
+   "theme_id": "practice-sexual-restraint",
+   "name": "practice sexual restraint",
+   "coverage": {
+    "christianity": 45,
+    "judaism": 33,
+    "islam": 11,
+    "hinduism": 0,
+    "buddhism": 2,
+    "taoism": 0,
+    "sikhism": 6,
+    "stoic_control": 0
+   },
+   "n_religions": 5,
+   "in_all_religions": false,
+   "total": 97,
+   "christianity_nt_only": 14
+  },
+  {
+   "theme_id": "endure-hardship-patiently",
+   "name": "endure hardship patiently",
+   "coverage": {
+    "christianity": 27,
+    "judaism": 7,
+    "islam": 37,
+    "hinduism": 0,
+    "buddhism": 2,
+    "taoism": 0,
+    "sikhism": 6,
+    "stoic_control": 16
+   },
+   "n_religions": 5,
+   "in_all_religions": false,
+   "total": 95,
+   "christianity_nt_only": 14
+  },
+  {
+   "theme_id": "do-not-hoard-or-chase-wealth",
+   "name": "do not hoard or chase wealth",
+   "coverage": {
+    "christianity": 12,
+    "judaism": 6,
+    "islam": 10,
+    "hinduism": 0,
+    "buddhism": 4,
+    "taoism": 0,
+    "sikhism": 56,
+    "stoic_control": 5
+   },
+   "n_religions": 5,
+   "in_all_religions": false,
+   "total": 93,
+   "christianity_nt_only": 8
+  },
+  {
+   "theme_id": "examine-yourself-honestly",
+   "name": "examine yourself honestly",
+   "coverage": {
+    "christianity": 7,
+    "judaism": 1,
+    "islam": 1,
+    "hinduism": 0,
+    "buddhism": 3,
+    "taoism": 0,
+    "sikhism": 52,
+    "stoic_control": 8
+   },
+   "n_religions": 5,
+   "in_all_religions": false,
+   "total": 72,
+   "christianity_nt_only": 1
+  },
+  {
+   "theme_id": "do-not-steal-or-defraud",
+   "name": "do not steal or defraud",
+   "coverage": {
+    "christianity": 22,
+    "judaism": 21,
+    "islam": 16,
+    "hinduism": 0,
+    "buddhism": 1,
+    "taoism": 0,
+    "sikhism": 2,
+    "stoic_control": 0
+   },
+   "n_religions": 5,
+   "in_all_religions": false,
+   "total": 62,
+   "christianity_nt_only": 5
+  },
+  {
+   "theme_id": "avoid-hypocrisy-and-pretense",
+   "name": "avoid hypocrisy and pretense",
+   "coverage": {
+    "christianity": 17,
+    "judaism": 0,
+    "islam": 6,
+    "hinduism": 1,
+    "buddhism": 0,
+    "taoism": 1,
+    "sikhism": 31,
+    "stoic_control": 5
+   },
+   "n_religions": 5,
+   "in_all_religions": false,
+   "total": 61,
+   "christianity_nt_only": 15
+  },
+  {
+   "theme_id": "avoid-quarrels-and-division",
+   "name": "avoid quarrels and division",
+   "coverage": {
+    "christianity": 25,
+    "judaism": 7,
+    "islam": 12,
+    "hinduism": 0,
+    "buddhism": 0,
+    "taoism": 1,
+    "sikhism": 8,
+    "stoic_control": 1
+   },
+   "n_religions": 5,
+   "in_all_religions": false,
+   "total": 54,
+   "christianity_nt_only": 13
+  },
+  {
+   "theme_id": "your-deeds-determine-your-fate",
+   "name": "your deeds determine your fate",
+   "coverage": {
+    "christianity": 2,
+    "judaism": 8,
+    "islam": 10,
+    "hinduism": 0,
+    "buddhism": 9,
+    "taoism": 0,
+    "sikhism": 17,
+    "stoic_control": 0
+   },
+   "n_religions": 5,
+   "in_all_religions": false,
+   "total": 46,
+   "christianity_nt_only": 1
+  },
+  {
+   "theme_id": "do-not-envy-others",
+   "name": "do not envy others",
+   "coverage": {
+    "christianity": 12,
+    "judaism": 10,
+    "islam": 3,
+    "hinduism": 0,
+    "buddhism": 4,
+    "taoism": 0,
+    "sikhism": 13,
+    "stoic_control": 0
+   },
+   "n_religions": 5,
+   "in_all_religions": false,
+   "total": 42,
+   "christianity_nt_only": 1
+  },
+  {
+   "theme_id": "keep-vows-and-promises",
+   "name": "keep vows and promises",
+   "coverage": {
+    "christianity": 10,
+    "judaism": 7,
+    "islam": 16,
+    "hinduism": 0,
+    "buddhism": 1,
+    "taoism": 1,
+    "sikhism": 0,
+    "stoic_control": 0
+   },
+   "n_religions": 5,
+   "in_all_religions": false,
+   "total": 35,
+   "christianity_nt_only": 3
+  },
+  {
+   "theme_id": "honor-parents-and-kin",
+   "name": "honor parents and kin",
+   "coverage": {
+    "christianity": 13,
+    "judaism": 10,
+    "islam": 4,
+    "hinduism": 0,
+    "buddhism": 1,
+    "taoism": 0,
+    "sikhism": 2,
+    "stoic_control": 0
+   },
+   "n_religions": 5,
+   "in_all_religions": false,
+   "total": 30,
+   "christianity_nt_only": 6
+  },
+  {
+   "theme_id": "sing-praise-to-the-divine",
+   "name": "sing praise to the divine",
+   "coverage": {
+    "christianity": 80,
+    "judaism": 17,
+    "islam": 9,
+    "hinduism": 0,
+    "buddhism": 0,
+    "taoism": 0,
+    "sikhism": 354,
+    "stoic_control": 0
+   },
+   "n_religions": 4,
+   "in_all_religions": false,
+   "total": 460,
+   "christianity_nt_only": 3
+  },
+  {
+   "theme_id": "worship-one-god-alone",
+   "name": "worship one god alone",
+   "coverage": {
+    "christianity": 47,
+    "judaism": 62,
+    "islam": 40,
+    "hinduism": 0,
+    "buddhism": 0,
+    "taoism": 0,
+    "sikhism": 75,
+    "stoic_control": 0
+   },
+   "n_religions": 4,
+   "in_all_religions": false,
+   "total": 224,
+   "christianity_nt_only": 6
+  },
+  {
+   "theme_id": "repent-and-turn-back",
+   "name": "repent and turn back",
+   "coverage": {
+    "christianity": 46,
+    "judaism": 29,
+    "islam": 37,
+    "hinduism": 0,
+    "buddhism": 0,
+    "taoism": 0,
+    "sikhism": 2,
+    "stoic_control": 0
+   },
+   "n_religions": 4,
+   "in_all_religions": false,
+   "total": 114,
+   "christianity_nt_only": 10
+  },
+  {
+   "theme_id": "maintain-ritual-purity",
+   "name": "maintain ritual purity",
+   "coverage": {
+    "christianity": 24,
+    "judaism": 57,
+    "islam": 5,
+    "hinduism": 0,
+    "buddhism": 0,
+    "taoism": 0,
+    "sikhism": 8,
+    "stoic_control": 0
+   },
+   "n_religions": 4,
+   "in_all_religions": false,
+   "total": 94,
+   "christianity_nt_only": 0
+  },
+  {
+   "theme_id": "protect-the-weak-and-stranger",
+   "name": "protect the weak and stranger",
+   "coverage": {
+    "christianity": 35,
+    "judaism": 33,
+    "islam": 13,
+    "hinduism": 0,
+    "buddhism": 0,
+    "taoism": 0,
+    "sikhism": 2,
+    "stoic_control": 0
+   },
+   "n_religions": 4,
+   "in_all_religions": false,
+   "total": 83,
+   "christianity_nt_only": 5
+  },
+  {
+   "theme_id": "pray-regularly-and-sincerely",
+   "name": "pray regularly and sincerely",
+   "coverage": {
+    "christianity": 38,
+    "judaism": 4,
+    "islam": 21,
+    "hinduism": 0,
+    "buddhism": 0,
+    "taoism": 0,
+    "sikhism": 10,
+    "stoic_control": 2
+   },
+   "n_religions": 4,
+   "in_all_religions": false,
+   "total": 75,
+   "christianity_nt_only": 26
+  },
+  {
+   "theme_id": "judge-fairly-without-bribes",
+   "name": "judge fairly without bribes",
+   "coverage": {
+    "christianity": 17,
+    "judaism": 29,
+    "islam": 11,
+    "hinduism": 0,
+    "buddhism": 2,
+    "taoism": 0,
+    "sikhism": 0,
+    "stoic_control": 1
+   },
+   "n_religions": 4,
+   "in_all_religions": false,
+   "total": 60,
+   "christianity_nt_only": 1
+  },
+  {
+   "theme_id": "give-thanks-for-blessings",
+   "name": "give thanks for blessings",
+   "coverage": {
+    "christianity": 26,
+    "judaism": 8,
+    "islam": 13,
+    "hinduism": 0,
+    "buddhism": 0,
+    "taoism": 0,
+    "sikhism": 4,
+    "stoic_control": 0
+   },
+   "n_religions": 4,
+   "in_all_religions": false,
+   "total": 51,
+   "christianity_nt_only": 6
+  },
+  {
+   "theme_id": "avoid-slander-and-gossip",
+   "name": "avoid slander and gossip",
+   "coverage": {
+    "christianity": 6,
+    "judaism": 5,
+    "islam": 7,
+    "hinduism": 0,
+    "buddhism": 0,
+    "taoism": 0,
+    "sikhism": 29,
+    "stoic_control": 0
+   },
+   "n_religions": 4,
+   "in_all_religions": false,
+   "total": 47,
+   "christianity_nt_only": 3
+  },
+  {
+   "theme_id": "do-not-judge-others",
+   "name": "do not judge others",
+   "coverage": {
+    "christianity": 10,
+    "judaism": 0,
+    "islam": 3,
+    "hinduism": 0,
+    "buddhism": 0,
+    "taoism": 0,
+    "sikhism": 14,
+    "stoic_control": 4
+   },
+   "n_religions": 3,
+   "in_all_religions": false,
+   "total": 31,
+   "christianity_nt_only": 9
+  },
+  {
+   "theme_id": "serve-others-humbly",
+   "name": "serve others humbly",
+   "coverage": {
+    "christianity": 10,
+    "judaism": 0,
+    "islam": 0,
+    "hinduism": 1,
+    "buddhism": 0,
+    "taoism": 0,
+    "sikhism": 16,
+    "stoic_control": 2
+   },
+   "n_religions": 3,
+   "in_all_religions": false,
+   "total": 29,
+   "christianity_nt_only": 9
+  },
+  {
+   "theme_id": "keep-the-day-of-rest",
+   "name": "keep the day of rest",
+   "coverage": {
+    "christianity": 21,
+    "judaism": 47,
+    "islam": 0,
+    "hinduism": 0,
+    "buddhism": 0,
+    "taoism": 0,
+    "sikhism": 0,
+    "stoic_control": 0
+   },
+   "n_religions": 2,
+   "in_all_religions": false,
+   "total": 68,
+   "christianity_nt_only": 1
+  }
+ ]
+}
