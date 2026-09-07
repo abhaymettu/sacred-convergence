@@ -1,3 +1,5 @@
+The paper lives at https://www.abhaymettu.com/research/sacred-convergence/ - this repo holds the data, code, and every intermediate artifact behind it.
+
 # sacred-convergence
 
 What do the major religious texts independently agree on? We extracted every advice-shaped passage from 122,230 verses across nine public corpora (Bible, Tanakh, Quran, Bhagavad Gita, Dhammapada, Tao Te Ching, Guru Granth Sahib, plus Marcus Aurelius and Epictetus as a secular Stoic control), clustered them into 50 advice themes, and found nine that appear in every religious tradition - each mapped to the psychology literature with verified effect sizes.
